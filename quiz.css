@@ -1,0 +1,128 @@
+.login{
+  
+    border: 0px;
+    box-shadow: 5px 5px 12px ;
+    width: 250px;
+    margin-left: 600px;
+    padding: 100px;
+    border-radius: 20px;
+    margin-top: 100px;
+    background-color: white;
+    }
+
+    label{
+        padding: 50px;
+        padding-bottom:50px ;
+        margin-left: 30px;
+        
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="email"]
+    {
+        margin-bottom: 20px;
+        margin-left: 30px;
+    
+       border-radius: 8px;
+       box-shadow: 0px 4px 12px rgba(33,147,176,0.2);  
+     
+     
+
+
+    }
+/*linear gradient for smooth transition btw 2 or more color*/
+    body{ 
+        background: linear-gradient( 135deg,#2193b0 0%,#6dd5ed 100%); /*135 degree bottom left corner toward top right corner
+        #2193b0 is darker blue #6dd5ed is light blue*/
+    }
+
+    button:hover{
+        color: aliceblue;
+        background-color: #1e90ff;
+        cursor: pointer;
+        box-shadow: 0px 4px 8px rgba(30,144,255,0.4);
+       
+    }
+
+    .container{
+    
+        width: 700px;
+       margin-top: 100px;
+       margin-left: 450px;
+        text-align: center;
+        padding: 20px;
+        box-shadow: 7px 7px 12px 3px black;
+        border-radius: 20px;
+        background-color: aliceblue;
+        
+    }
+    .option{
+        border: 2px solid white;
+        border-radius: 20px;
+        padding: 10px;
+    
+        
+            margin-bottom: 50px;
+     }
+
+     .question{
+        margin-bottom: 50px;
+        margin-top: 30px;
+        border-radius: 20px;
+        padding: 10px;
+        background-color: lightskyblue;
+     }
+
+
+     .box{
+        border: 2px solid white;
+        border-radius: 20px;
+        width: 200px;
+        background-color: aliceblue;
+        height: 200px;
+        text-align: center;
+        margin-left: 400px;
+        margin-top: 100px;
+        box-shadow:5px 5px 12px black ;
+
+     }
+     .box2{
+        border: 2px solid white;
+        border-radius: 20px;
+        width: 200px;
+        background-color: aliceblue;
+        height: 200px;
+        text-align: center;
+        margin-left: 900px;
+        margin-top: -200px;
+        box-shadow:5px 5px 12px black ;
+      
+     }
+
+     .box3{
+        border: 2px solid white;
+        border-radius: 20px;
+        width: 220px;
+        background-color: aliceblue;
+        height: 200px;
+        text-align: center;
+        margin-top: 150px;
+        margin-left: 400px;
+        box-shadow:5px 5px 12px black ;
+     }
+
+     .box4{
+        border: 2px solid white;
+        border-radius: 20px;
+        width: 200px;
+        background-color: aliceblue;
+        height: 200px;
+        text-align: center;
+        margin-left: 900PX;
+        margin-top: -200px;
+        box-shadow:5px 5px 12px black ;
+     }
+
+
+    
